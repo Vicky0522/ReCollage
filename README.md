@@ -25,7 +25,7 @@
 
 > The official repo for "ReCollage: Self-Supervised Token Collages as Memory for Controllable Video Generation".
 
-<!-- TODO: drag the teaser mp4 into the GitHub editor here; GitHub turns it into a https://github.com/user-attachments/assets/... line. -->
+https://github.com/user-attachments/assets/672ac1b1-898c-445d-8a09-600b5389b31a
 
 ## 🔧 TODO
 - [ ] Release code and weights
