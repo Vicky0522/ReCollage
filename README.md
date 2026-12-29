@@ -17,7 +17,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/arXiv-coming%20soon-lightgrey">
+  <a href="https://arxiv.org/abs/2612.43692" target='_blank'>
+    <img src="https://img.shields.io/badge/arXiv-2612.43692-blue?">
+  </a>
   <a href="https://vicky0522.github.io/recollage-webpage/" target='_blank'>
     <img src="https://img.shields.io/badge/Project-&#x1F680-blue">
   </a>
@@ -48,7 +50,7 @@ If our work is helpful for your research, please consider citing:
 @article{ouyang2026recollage,
   title={ReCollage: Self-Supervised Token Collages as Memory for Controllable Video Generation},
   author={Ouyang, Wenqi and Zhou, Yifan and Wang, Yuxi and Lan, Yushi and Xiao, Zeqi and Kang, Xiaoyang and Yang, Lei and Yang, Shuai and Pan, Xingang},
-  journal={arXiv preprint arXiv:XXXX.XXXXX},
+  journal={arXiv preprint arXiv:2612.43692},
   year={2026}
 }
 ```
